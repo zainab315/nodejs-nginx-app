@@ -10,7 +10,7 @@ const server = http.createServer((req, res) => {
         <h2>Successfully Deployed on Azure VM</h2>
         <p>Running inside Docker Container</p>
     `);
-});
+}); 
 
 server.listen(3000, '0.0.0.0', () => {
     console.log('Node.js server running on port 3000');
